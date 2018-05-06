@@ -32,3 +32,6 @@ To order a certain mesh group to be shown when the Form Variation is applied, si
 The Fox Engine also uses to swap textures that are currently during the game. This technique is used in a variety of places, for example, to allow one model to be used for all FOB swimsuits. The game simply uses a Form Variation to switch the skin and clothes textures out for new ones, similarly, the technique is used in the fatigue camouflage system in order to allow the game to efficiently swap camp textures without having to change anything else.
 
 ## Designating a texture to be swapped.
+For a texture swap operation, three things are required. The first is the *name of the texture*, which goes in the ** "Texture File Name" ** field. The next two are a bit trickier, but still make intuitive sense. Fox Engine models can have many materials, and some might share the same texture, and some might not. For this reason, a *material instance name* needs to be provided, and goes in the ** "Material Instance Name" ** field. Material instances need many 
+
+*Note: material instance names are* not *the same as material type names, which will start with something that looks like `fox3DDC_`, `fox3DDF_`, or `fox3DFW_`, while material instance names will typically be entirely lowercase with no `fox3D...` prefixing the name.*
