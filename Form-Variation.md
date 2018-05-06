@@ -6,7 +6,7 @@ The Fox Engine uses fv2 files to easily manipulate models while the game is runn
 4. Attach another model via bones (this means that the attached model will be rigged to the original model's skeleton.)
 5. Attach another model to a connection point (this means that the attached model will be connected to the connection point and will be modified by it, and will not be rigged to the original model's skeleton.)
 
-*Note: There can only be 256 of* each type *of Form Variation operation.*
+*Note: There can only be 255 of* each type *of Form Variation operation.*
 
 *Note: There is an as-of-yet-unsupported section in the file (section 2) which appears to control automatic operation application based on gender, and the random application of a given operation in a list.*
 
