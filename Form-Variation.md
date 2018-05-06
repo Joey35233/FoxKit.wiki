@@ -37,3 +37,8 @@ To create a new texture swap operation, simply create a new `Texture Swap` entry
 *Note: material instance names are* not *the same as material type names, which will start with something that looks like `fox3DDC_`, `fox3DDF_`, or `fox3DFW_`, while material instance names will typically be entirely lowercase with no `fox3D...` prefixing the name.*
 
 *Note: a full list of materials, including their respective material type names and utilized texture type names for standard model shaders in TPP can be found [here](https://github.com/TinManTex/mgsv-deminified-lua/blob/master/data1/shaders/dx11/GrModelShaders_dx11.lua), while a list of TPP-exclusive shaders can be found [here](https://github.com/TinManTex/mgsv-deminified-lua/blob/master/data1/shaders/dx11/TppShaders_dx11.lua).*
+
+# Model attachments
+
+## Introduction
+The Fox Engine also used Form Variations to attach one model to the targeted model. One simple example is the MGO hat system; a Form Variation is used with a model attachment operation to attach the hat to the model. There are two ways a model can be attached to the target, the first being bones, which means that the attached model will be positioned at its position relative to the origin of the target's object space and will be skinned to the target's skeleton, thus deforming with it, and the second way is via a connection point. The attached model will be modified by the connection point it is attached to, and will not deform (move) with the target's skeleton.
