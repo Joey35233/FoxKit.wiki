@@ -21,10 +21,10 @@ FormVarations store names as hashes, and thus FoxKit needs to reference some dic
 The Fox Engine's model format, `.fmdl`, divides the model up into sub-meshes which it then groups into named mesh groups. Mesh groups can be recognized by their prefix, `MESH_`.
 
 ## Designating a mesh group to be hidden
-To order a certain mesh group to be hidden when the Form Variation is applied, simply create an new `Hidden Mesh Group` entry and enter the name of the mesh group you want to be hidden in the field that appears. Again, this name should start with `MESH_`.
+To order a certain mesh group to be hidden when the Form Variation is applied, simply create a new `Hidden Mesh Group` entry and enter the *name of the mesh group* you want to be hidden in the field that appears. Again, this name should start with `MESH_`.
 
 ## Designating a mesh group to be shown
-To order a certain mesh group to be shown when the Form Variation is applied, simply create an new `Shown Mesh Group` entry and enter the name of the mesh group you want to be shown in the field that appears. Again, this name should start with `MESH_`.
+To order a certain mesh group to be shown when the Form Variation is applied, simply create a new `Shown Mesh Group` entry and enter the *name of the mesh group* you want to be shown in the field that appears. Again, this name should start with `MESH_`.
 
 # Creating a new texture swap operation
 
@@ -32,6 +32,6 @@ To order a certain mesh group to be shown when the Form Variation is applied, si
 The Fox Engine also uses to swap textures that are currently during the game. This technique is used in a variety of places, for example, to allow one model to be used for all FOB swimsuits. The game simply uses a Form Variation to switch the skin and clothes textures out for new ones, similarly, the technique is used in the fatigue camouflage system in order to allow the game to efficiently swap camp textures without having to change anything else.
 
 ## Designating a texture to be swapped.
-For a texture swap operation, three things are required. The first is the *name of the texture*, which goes in the ** "Texture File Name" ** field. The next two are a bit trickier, but still make intuitive sense. Fox Engine models can have many materials, and some might share the same texture, and some might not. For this reason, a *material instance name* needs to be provided, and goes in the ** "Material Instance Name" ** field. Material instances need many 
+To create a new texture swap operation, simply create a new `Texture Swap` entry and fill out the fields, for which three things are required. The first is the *name of the texture*, which goes in the `Texture File Name` field. The next two are a bit trickier, but still make intuitive sense. Fox Engine models can have many materials, and some might share the same texture, and some might not. For this reason, a *material instance name* needs to be provided, and goes in the `Material Instance Name` field. Material instances need many 
 
 *Note: material instance names are* not *the same as material type names, which will start with something that looks like `fox3DDC_`, `fox3DDF_`, or `fox3DFW_`, while material instance names will typically be entirely lowercase with no `fox3D...` prefixing the name.*
