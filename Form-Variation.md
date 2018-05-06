@@ -6,6 +6,10 @@ The Fox Engine uses fv2 files to easily manipulate models while the game is runn
 4. Attach another model via bones (this means that the attached model will be rigged to the original model's skeleton.)
 5. Attach another model to a connection point (this means that the attached model will be connected to the connection point and will be modified by it, and will not be rigged to the original model's skeleton.)
 
+*Note: There can only be 256 of* each type *of Form Variation operation.*
+
+*Note: There is an as-of-yet-unsupported section in the file (section 2) which appears to control automatic operation application based on gender, and the random application of a given operation in a list.*
+
 # Preferences
 FormVarations store names as hashes, and thus FoxKit needs to reference some dictionaries in order to attempt to unhash this data. FormVariation preferences can be configured in the menu accessed by clicking FoxKit > Preferences > Parts Builder > Form Variation.
 
@@ -48,3 +52,12 @@ To attach a model to the target via bones, only one parameter is necessary: *the
 
 ## Designating a model to be attached via connection points.
 To attach a model to the target via a connection point, two parameters are necessary: *the name of the connection point*, which goes in the `CNP Name` field, and *the name of the model to be attached*, which goes in the `Model File Name` field, but a *frdv file name*, which goes in the `Frdv File Name` field, and/or a *sim file name*, which goes in the `Sim File Name` field can, optionally, be used as well. Connection point names can be recognized by their prefix, `CNP_`. If you do not want to use any of these optional fields, simply leave them as blank strings.
+
+# Exporting a Form Variation to a .fv2 file
+
+Once you're finished making your Form Variation, the next step is make it usable in-game!
+
+1. Select the Form Variation asset in the asset manager.
+2. Click on the Export button in the editor.
+
+Once that's done, you have your own .fv2 file! If there are any errors, please report them.
