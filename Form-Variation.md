@@ -61,3 +61,6 @@ Once you're finished making your Form Variation, the next step is make it usable
 2. Click on the Export button in the editor.
 
 Once that's done, you have your own .fv2 file! If there are any errors, please report them.
+
+# Gotchas
+There may be some importation failures when attempting to import soldier (both enemy and DD)-based fv2s, as the soldier system appears to rely on section 2 for the variation (the non-Form Variation kind!) of outfits.
